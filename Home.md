@@ -1,11 +1,14 @@
 Welcome to the OutboundFunds wiki!
 
-Use the following documentation to learn how to setup, use and customize Outbound Funds.  If you have bugs to report or feature requests, please log those as new issues here on GitHub. 
+Use the following documentation to learn how to setup, use and customize Outbound Funds.  
 
-To Log an issue, use the following tags to properly classify your issue
+## Report an issue or request a new feature
+
+Please log those as new issues here on GitHub. Use the following tags to properly classify your issue
 Issue or bug = "bug"
 Feature Requests = "enhancement"
 
+## Connect With Other Users
 You can connect with fellow users of OutBound Funs in the Salesforce.org Power of Us HUB [Community Project - Outbound Funds](https://powerofus.force.com/s/group/0F980000000CvlMCAS/community-project-outbound-funds)
 
 # MANAGED PACKAGE INSTRUCTIONS
