@@ -32,7 +32,7 @@ Feature Requests = "enhancement"
 # ADDITIONAL LINKS
 
 * Connect With Other Users
-You can connect with fellow users of OutBound Funs in the Salesforce.org Power of Us HUB 
+You can connect with fellow users of Outbound Funds in the Salesforce.org Power of Us HUB 
    * [Community Project - Outbound Funds](https://powerofus.force.com/s/group/0F980000000CvlMCAS/community-project-outbound-funds)
 * Give us feedback!
    * [Grants Management Survey](https://goo.gl/w6dKhy)
