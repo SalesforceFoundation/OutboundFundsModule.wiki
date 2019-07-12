@@ -3,8 +3,7 @@ Hello! Use the included documentation to learn how to setup, use and customize O
 **Outbound Funds Overview**
 The Outbound Funds (Core) managed package (and the NPSP Extension) has been designed to be a solid, expandable foundation for managing outbound grants, scholarships, internal programmatic funding requests… the possible use cases are truly endless!
 * [Core Package Basics](https://github.com/SFDO-Community/OutboundFunds/wiki/Outbound-Funds-Core-Package)
-* NPSP Extension Package
-[https://goo.gl/W4pLhS](https://goo.gl/W4pLhS)
+* [NPSP Extension Package Basics](https://github.com/SFDO-Community/OutboundFunds/wiki/Outbound-Funds-NPSP-Extension-Package)
 * [Use Cases](https://github.com/SFDO-Community/OutboundFunds/wiki/Use-Cases)
 * [Requirements Object](https://github.com/SFDO-Community/OutboundFunds/wiki/Requirements-Object)
 * [Funding Request Object](https://github.com/SFDO-Community/OutboundFunds/wiki/Funding-Request-Object)
