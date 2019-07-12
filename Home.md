@@ -31,11 +31,9 @@ Feature Requests = "enhancement"
 
 # ADDITIONAL LINKS
 
-# Connect With Other Users
+* Connect With Other Users
 You can connect with fellow users of OutBound Funs in the Salesforce.org Power of Us HUB [Community Project - Outbound Funds](https://powerofus.force.com/s/group/0F980000000CvlMCAS/community-project-outbound-funds)
-
-# Give us feedback!
+* Give us feedback!
 [Grants Management Survey](https://goo.gl/w6dKhy)
 [Community Impact Survey](https://forms.gle/byh6kx8gy2f4fEXq7)
-
-# [Walkthrough Video](https://youtu.be/gcLrYoDPTxE)
+* [Walkthrough Video](https://youtu.be/gcLrYoDPTxE)
