@@ -26,10 +26,7 @@ Please log those as new issues here on GitHub. Use the following tags to properl
 Issue or bug = "bug"
 Feature Requests = "enhancement"
 
-## Connect With Other Users
-You can connect with fellow users of OutBound Funs in the Salesforce.org Power of Us HUB [Community Project - Outbound Funds](https://powerofus.force.com/s/group/0F980000000CvlMCAS/community-project-outbound-funds)
-
-# MANAGED PACKAGE INSTRUCTIONS
+# ADDITIONAL LINKS
 
 ## Core Package 
 [https://goo.gl/uinHq4](https://goo.gl/uinHq4)
@@ -37,8 +34,8 @@ You can connect with fellow users of OutBound Funs in the Salesforce.org Power o
 ## NPSP Extension Package
 [https://goo.gl/W4pLhS](https://goo.gl/W4pLhS)
 
-# Use Cases, Configuration and Beyond 
-[http://bit.ly/OBFucab](http://bit.ly/OBFucab)
+## Connect With Other Users
+You can connect with fellow users of OutBound Funs in the Salesforce.org Power of Us HUB [Community Project - Outbound Funds](https://powerofus.force.com/s/group/0F980000000CvlMCAS/community-project-outbound-funds)
 
 # Give us feedback!
 [https://goo.gl/w6dKhy](https://goo.gl/w6dKhy)
