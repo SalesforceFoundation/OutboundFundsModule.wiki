@@ -7,8 +7,7 @@ This feature was first released as an unmanaged package late in 2017 and provide
 
 # What do you get with Outbound Funds (Core)?
 Outbound Funds (Core) has four custom objects that connect only to Standard Salesforce objects. With no dependence/connection to objects from the Nonprofit Success Pack (NPSP), this package can be used by any organization wishing to customize their Salesforce to manage Outbound Funds.
-[IMAGE]
-
+![https://github.com/emilymorse/OutboundFunds/blob/master/images/Custom%20Objects.png](Image)
 ## New Custom Objects
 * **Funding Program** - Thematic or strategic programs at an organization that have money to give to those requesting funds from the organization. 
 * **Funding Request** - Applications for funding. These can be for outside organizations or internal requests for funding. It can be linked to an Account, Contact or User as the applicant. 
@@ -29,8 +28,7 @@ Outbound Funds (Core) has four custom objects that connect only to Standard Sale
    1. [Production (Live) Link](https://login.salesforce.com/?ec=302&startURL=%2Fpackaging%2FinstallPackage.apexp%3Fp0%3D04tf4000002pkVC)
    1. [Sandbox Link](https://test.salesforce.com/?ec=302&startURL=%2Fpackaging%2FinstallPackage.apexp%3Fp0%3D04tf4000002pkVC)
 1. Log into Salesforce
-1. An installation page will appear, select the **Install for All Users** radio button and click **Install**.
-[IMAGE]
+1. An installation page will appear, select the **Install for All Users** radio button and click **Install**. ![https://github.com/emilymorse/OutboundFunds/blob/master/images/Install.png](Image)
 1. The package will install, and an email will be sent upon completion of install.
 
 ## Post Install Instructions
