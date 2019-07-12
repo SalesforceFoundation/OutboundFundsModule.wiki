@@ -3,7 +3,7 @@ The Outbound Funds NPSP Extension is a package to connect the Outbound Funds (Co
 
 # What do you get with Outbound Funds NPSP Extension?
 Outbound Funds (Core) has four custom objects that connect only to Standard Salesforce objects. The Outbound Funds Extension Package adds to this functionality with an additional custom object. This package can be used by an organization with NPSP wishing to customize their Salesforce to manage Outbound Funds. 
-[IMAGE]
+![Image](https://github.com/SFDO-Community/OutboundFunds/blob/emilymorse-patch-1/images/Custom%20Objects%20NPSP.png)
 ## New Custom Objects
 * **GAU Expenditures** - Record that connects Disbursements to General Accounting Units to show from which General Accounting unit the funds should be disbursed.
 ## Modifications to Existing Objects
@@ -23,7 +23,7 @@ Outbound Funds (Core) has four custom objects that connect only to Standard Sale
    1. [Sandbox Link](https://test.salesforce.com/?ec=302&startURL=%2Fpackaging%2FinstallPackage.apexp%3Fp0%3D04tf4000003PWyy)
 1. Log into Salesforce
 1. An installation page will appear, select the **Install for All Users** radio button and click **Install**.
-[IMAGE]
+![Image](https://github.com/SFDO-Community/OutboundFunds/blob/emilymorse-patch-1/images/Install%20NPSP.png)
 1. The package will install, and an email will be sent upon completion of install.
 
 ## Post Install Setup
@@ -31,9 +31,9 @@ Outbound Funds (Core) has four custom objects that connect only to Standard Sale
 **Disbursement**
 1. Go to Setup.
 1. Click on the Object Manager Tab and Select **Disbursement**.
-[IMAGE]
+![Image](https://github.com/SFDO-Community/OutboundFunds/blob/emilymorse-patch-1/images/Disbursement.png)
 1. Click on Page Layouts in the sidebar and Click on **Page Layout Assignment**.
-[IMAGE]
+![Image](https://github.com/SFDO-Community/OutboundFunds/blob/emilymorse-patch-1/images/Disbursement%20Layout.png)
 1. Edit the assignment to Assign the Disbursement NPSP Layout to all relevant profiles.
 1. In the sidebar, click on **Lightning Record Pages**.
 1. Click on the Disbursement NPSP Record Page.
@@ -48,9 +48,9 @@ Outbound Funds (Core) has four custom objects that connect only to Standard Sale
 **General Accounting Units**
 1. Go to Setup.
 1. Click on the Object Manager Tab and Select **General Accounting Unit**.
-[IMAGE]
+![Image](https://github.com/SFDO-Community/OutboundFunds/blob/emilymorse-patch-1/images/GAU.png)
 1. Click on Page Layouts in the sidebar and Click on **Page Layout Assignment**.
-[IMAGE]
+![Image](https://github.com/SFDO-Community/OutboundFunds/blob/emilymorse-patch-1/images/GAU%20Layout.png)
 1. Edit the assignment to Assign the GAU Outbound Funds Layout to all relevant profiles.
 1. In the sidebar, click on **Lightning Record Pages**.
 1. Click on the GAU Outbound Funds Record Page
@@ -65,7 +65,7 @@ Outbound Funds (Core) has four custom objects that connect only to Standard Sale
 **GAU Expenditures**
 1. Go to Setup.
 1. Click on the Object Manager Tab and Select **GAU Expenditure**.
-[IMAGE]
+![Image](https://github.com/SFDO-Community/OutboundFunds/blob/emilymorse-patch-1/images/GAU%20Expenditure.png)
 1. In the sidebar, click on **Lightning Record Pages**.
 1. Click on the GAU Expenditure Record Page.
 1. Click on View.
