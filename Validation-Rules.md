@@ -22,7 +22,7 @@ The Outbound Funds Package does not contain any validation rules out of the box.
     1. Error Message: What will appear on page to user when error is triggered.
     1. Error Location: Either at the top of the page or by the field
     1. The page would look as follows:
-![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Validation%20Rule%20Edit.png)
+![Image](https://github.com/SFDO-Community/OutboundFunds/blob/master/images/Validation%20Rule%20Edit.png)
     1. Click **Save** to Activate.
 
 For more information on Validation Rules and how to create them, check out this [Trailhead Trail](https://trailhead.salesforce.com/en/content/learn/modules/point_click_business_logic/validation_rules).
