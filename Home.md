@@ -12,7 +12,7 @@ The Outbound Funds (Core) managed package (and the NPSP Extension) has been desi
 * [Path for Funding Requests](https://github.com/SFDO-Community/OutboundFunds/wiki/Path-for-Funding-Requests)
 * [Approval Processes](https://github.com/SFDO-Community/OutboundFunds/wiki/Approval-Processes)
 * [Validation Rules](https://github.com/SFDO-Community/OutboundFunds/wiki/Validation-Rules)
-* [Other Suggested Automation](https://github.com/emilymorse/OutboundFunds/wiki/Other-Suggested-Automation)
+* [Other Suggested Automation](https://github.com/SFDO-Community/OutboundFunds/wiki/Other-Suggested-Automation)
 
 **Beyond the Package**
 These sections are a collection of additional, optional configuration suggestions and may include some paid products. This not an exhaustive list of all products that could be used; additional options can be reviewed on the Salesforce Appexchange. Products listed here are not endorsements and should be evaluated by your organization before use.
