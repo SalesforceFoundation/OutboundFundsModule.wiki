@@ -17,7 +17,7 @@ The Outbound Funds (Core) managed package (and the NPSP Extension) has been desi
 **Beyond the Package**
 These sections are a collection of additional, optional configuration suggestions and may include some paid products. This not an exhaustive list of all products that could be used; additional options can be reviewed on the Salesforce Appexchange. Products listed here are not endorsements and should be evaluated by your organization before use.
 * [Applications](https://github.com/SFDO-Community/OutboundFunds/wiki/Applications)
-* [Portal](https://github.com/emilymorse/OutboundFunds/wiki/Portal)
+* [Portal](https://github.com/SFDO-Community/OutboundFunds/wiki/Portal)
 * [Connecting to EDA](https://github.com/emilymorse/OutboundFunds/wiki/Connecting-to-EDA)  
 
 ## Report an issue or request a new feature
