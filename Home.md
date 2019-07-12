@@ -2,6 +2,9 @@ Hello! Use the included documentation to learn how to setup, use and customize O
 
 **Outbound Funds Overview**
 The Outbound Funds (Core) managed package (and the NPSP Extension) has been designed to be a solid, expandable foundation for managing outbound grants, scholarships, internal programmatic funding requests… the possible use cases are truly endless!
+* [Core Package Basics](https://github.com/SFDO-Community/OutboundFunds/wiki/Outbound-Funds-Core-Package)
+* NPSP Extension Package
+[https://goo.gl/W4pLhS](https://goo.gl/W4pLhS)
 * [Use Cases](https://github.com/SFDO-Community/OutboundFunds/wiki/Use-Cases)
 * [Requirements Object](https://github.com/SFDO-Community/OutboundFunds/wiki/Requirements-Object)
 * [Funding Request Object](https://github.com/SFDO-Community/OutboundFunds/wiki/Funding-Request-Object)
@@ -28,17 +31,11 @@ Feature Requests = "enhancement"
 
 # ADDITIONAL LINKS
 
-## Core Package 
-[https://goo.gl/uinHq4](https://goo.gl/uinHq4)
-
-## NPSP Extension Package
-[https://goo.gl/W4pLhS](https://goo.gl/W4pLhS)
-
-## Connect With Other Users
+# Connect With Other Users
 You can connect with fellow users of OutBound Funs in the Salesforce.org Power of Us HUB [Community Project - Outbound Funds](https://powerofus.force.com/s/group/0F980000000CvlMCAS/community-project-outbound-funds)
 
 # Give us feedback!
-[https://goo.gl/w6dKhy](https://goo.gl/w6dKhy)
+[Grants Management Survey](https://goo.gl/w6dKhy)
+[Community Impact Survey](https://forms.gle/byh6kx8gy2f4fEXq7)
 
-# Walkthrough Video
-[https://youtu.be/gcLrYoDPTxE](https://youtu.be/gcLrYoDPTxE)
+# [Walkthrough Video](https://youtu.be/gcLrYoDPTxE)
