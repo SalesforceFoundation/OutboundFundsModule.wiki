@@ -25,7 +25,7 @@ Outbound Funds (Core) has four custom objects that connect only to Standard Sale
 
 # Installing Outbound Funds (Core)
 1. Click on the installation link: https://install.salesforce.org/products/outbound-funds/1.15.
-1. Log into Salesforce
+1. Log into Salesforce to install in either Production or a Sandbox.
 1. An installation page will appear, select the **Install for All Users** radio button and click **Install**.
 ![Image](https://github.com/SFDO-Community/OutboundFunds/blob/emilymorse-patch-1/images/Install.png)
 1. The package will install, and an email will be sent upon completion of install.
