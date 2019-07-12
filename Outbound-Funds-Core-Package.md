@@ -26,8 +26,8 @@ Outbound Funds (Core) has four custom objects that connect only to Standard Sale
 
 # Installing Outbound Funds (Core)
 1. Click on the appropriate installation link
-   1. Production (live) Org Link [INSERT LINK]
-   1. Sandbox Link [INSERT LINK]
+   1. [Production (Live) Link](https://login.salesforce.com/?ec=302&startURL=%2Fpackaging%2FinstallPackage.apexp%3Fp0%3D04tf4000002pkVC)
+   1. [Sandbox Link](https://test.salesforce.com/?ec=302&startURL=%2Fpackaging%2FinstallPackage.apexp%3Fp0%3D04tf4000002pkVC)
 1. Log into Salesforce
 1. An installation page will appear, select the **Install for All Users** radio button and click **Install**.
 [IMAGE]
