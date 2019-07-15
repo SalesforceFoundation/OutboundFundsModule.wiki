@@ -18,12 +18,15 @@ Outbound Funds (Core) has four custom objects that connect only to Standard Sale
    * Page Layout
 
 # Installing Outbound Funds (npsp)
-1. Click on the following installation link to launch the installer, you can install both the Core package and NPSP Extension package if you meet the prerequisites.
+1. Click on the following installation link to launch the installer, you can install both the Core package and NPSP Extension package at the same time if you meet the prerequisites.
    * [Install Package](https://install.salesforce.org/products/outbound-funds)
-1. Log into Salesforce
-1. An installation page will appear, select the **Install for All Users** radio button and click **Install**.
-![Image](https://github.com/SFDO-Community/OutboundFunds/blob/emilymorse-patch-1/images/Install%20NPSP.png)
-1. The package will install, and an email will be sent upon completion of install.
+1. Log into Salesforce to install in either Production or a Sandbox (top right).
+1. Click Allow on the following screen to allow the installer to make changes to your Salesforce instance.
+1. Click the "View Plan: Install" button to validate which packages are eligible to install (i.e. if you have NPSP you will be allowed to install the NPSP Extension package.)
+1. Click the "Start Pre-Install Validation" button to make sure the eligible packages are compatible with your instance.
+1. Once Pre-Install is complete.  You can choose to install/update the Outbound Funds Core package if needed, then the NPSP extension package, press Install to install the selected package(s)
+1. The package will install and confirmed on your screen upon completion; an email will also be sent upon completion.
+1. If there is any errors during installation, the installer will provide popup window with the error and a link for others to review the error message, please share this link on the [Power Of Us Hub](https://powerofus.force.com/s/group/0F980000000CvlMCAS/community-project-outbound-funds) group for assistance.  Also if upgrading from a previous version, see the [upgrade documentation](https://github.com/SFDO-Community/OutboundFunds/wiki/Funding-Request-Object) if you are using v1.13 or prior.
 
 ## Post Install Setup
 
