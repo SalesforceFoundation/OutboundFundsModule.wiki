@@ -1,6 +1,6 @@
 The Funding Requests Roles object enables you to track the people who are associated to your Funding Request. For each Funding Request Role record, you can specify the Funding Request, the person, their role (e.g., Applicant, Grant Manager), their status (e.g., Current, Former) and whether or not they are the Primary Contact for that Funding Request. Note that there is no out-of-the-box validation on the object to technically prevent you from tracking multiple Primary Contacts. **This change was made generally available with package version 1.16 as of 1/06/2020.**
 
-Organizations who install Outbound Funds after this date will have the wizard on page layout, but, **organizations who need to upgrade their package to this version should conduct the following steps to do so:**
+Organizations who install Outbound Funds after this date will have the button on page layout, but, **organizations who need to upgrade their package to this version should conduct the following steps to do so:**
 
 1. Via setup, navigate to the Funding Request Object.
 2. Select the Funding Request Layout
