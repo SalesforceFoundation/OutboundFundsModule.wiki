@@ -1,6 +1,4 @@
-The Disbursements wizard assists Users in creating the appropriate number and amounts of disbursements for a particular Funding Request. Each Disbursement includes a disbursement date and an amount. The tool will not enable you to track a greater value of disbursements for a particular Funding Request than the total Awarded Amount of the Funding Request.
-
-This change was made generally available with package version 1.16 as of 1/06/2020.
+The Disbursements wizard assists Users in creating the appropriate number and amounts of disbursements for a particular Funding Request. Each Disbursement includes a disbursement date and an amount. The tool will not enable you to track a greater value of disbursements for a particular Funding Request than the total Awarded Amount of the Funding Request. **This change was made generally available with package version 1.16 as of 1/06/2020.**
 
 Organizations who install Outbound Funds after this date will have the wizard on page layout, but, organizations who need to upgrade their package to this version should conduct the following steps to do so:
 
