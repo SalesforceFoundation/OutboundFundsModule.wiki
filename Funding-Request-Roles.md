@@ -4,7 +4,7 @@ Organizations who install Outbound Funds after this date will have the button on
 
 1. Via setup, navigate to the Funding Request Object.
 2. Select the Funding Request Layout
-3. From the Mobile & Lightning Action, add the Create Disbursement action to the Salesforce Mobile and Lightning Experience Action section.
+3. From the Mobile & Lightning Action, add the **Create Funding Request Role** action to the Salesforce Mobile and Lightning Experience Action section.
 ![FundingRequestRolePageLayout](https://github.com/SFDO-Community/OutboundFunds/blob/master/images/Create_Funding_Request_Role_Page_Layout.png)
 
 Once it has been added to the page layout, follow the steps below.
