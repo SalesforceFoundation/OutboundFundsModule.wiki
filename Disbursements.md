@@ -1,5 +1,16 @@
 The Disbursements wizard assists Users in creating the appropriate number and amounts of disbursements for a particular Funding Request. Each Disbursement includes a disbursement date and an amount. The tool will not enable you to track a greater value of disbursements for a particular Funding Request than the total Awarded Amount of the Funding Request.
 
+This change was made generally available with package version 1.16 as of 1/06/2020.
+
+Organizations who install Outbound Funds after this date will have the wizard on page layout, but, organizations who need to upgrade their package to this version should conduct the following steps to do so:
+
+1. Via setup, navigate to the Funding Request Object.
+2. Select the Funding Request Layout
+3. From the Mobile & Lightning Action, add the **Create Disbursement** action to the Salesforce Mobile and Lightning Experience Action section.
+![CreateDisbursementPageLayout](https://github.com/SFDO-Community/OutboundFunds/blob/master/images/Create_Disbursement_Page_Layout.png)
+
+Once it has been added to the page layout, follow the steps below.
+
 To create Disbursements:
 
 1. Go to your Funding Request record, and click the Create Disbursements button.
