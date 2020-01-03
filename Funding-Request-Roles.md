@@ -9,7 +9,7 @@ Organizations who install Outbound Funds after this date will have the button on
 
 Once it has been added to the page layout, follow the steps below.
 
-To create a Funding Request Contact:
+To create a Funding Request Role:
 ![FundingRequestRole](https://github.com/SFDO-Community/OutboundFunds/blob/master/images/Funding%20Request.png)
 1. Go to your Funding Request record. Click Create Funding Request Role from the quick actions bar.  Another method is to click New on the Funding Request Role related list.  
 2. Select your related contact from the Contact drop-down, or create a new contact as needed
