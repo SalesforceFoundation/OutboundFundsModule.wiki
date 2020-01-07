@@ -30,7 +30,7 @@ _**New Field(s)**_
 
 Type: Summary Field
 
-Description:
+Description: The rollup of all disbursements that do not have a status "Paid" or "Cancelled"
 
 Rollup of: Summarizes Disbursements not equal to "Paid" OR "Cancelled"
 
