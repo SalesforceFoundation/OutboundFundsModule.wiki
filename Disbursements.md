@@ -25,12 +25,17 @@ To create Disbursements:
 ![ScheduleDisbursements](https://github.com/SFDO-Community/OutboundFunds/blob/master/images/Schedule%20Disbursements.png)
 
 **New Field(s)**
+
 **Unpaid Disbursements** (Unpaid_Disbursements__c)
+
 Type: Summary Field
+
 Description:
+
 Rollup of: Summarizes Disbursements not equal to "Paid" OR "Cancelled"
 
 **Field Changes:**
+
 **Paid Disbursements** (Total_Disbursed__c), prev. label **Total Disbursed**
 
 Description Updated: Total of all disbursements with a status of "Paid"
