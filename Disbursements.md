@@ -32,11 +32,13 @@ Type: Summary Field
 
 Description: Rollup of: Summarizes Disbursements not equal to "Paid" OR "Cancelled"
 
+
 _**Field Changes:**_
 
 **Paid Disbursements** (Total_Disbursed__c), prev. label **Total Disbursed**
 
 Description Updated: Total of all disbursements with a status of "Paid"
+
 
 **Available for Disbursement** (Total_Remaining__c), prev. label **Total Remaining**
 
