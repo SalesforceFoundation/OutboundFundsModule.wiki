@@ -23,3 +23,18 @@ To create Disbursements:
 ![CalculateDisbursements](https://github.com/SFDO-Community/OutboundFunds/blob/master/images/Calculate%20Disbursements%20Settings.png)
 8. The system will calculate Disbursements based on the selected intervals and Amount. You can edit these inline if you want to make additional changes, and click Save when you're ready to commit these Disbursements to your Funding Request record.
 ![ScheduleDisbursements](https://github.com/SFDO-Community/OutboundFunds/blob/master/images/Schedule%20Disbursements.png)
+
+**New Field(s)**
+**Unpaid Disbursements** (Unpaid_Disbursements__c)
+Type: Summary Field
+Description:
+Rollup of: Summarizes Disbursements not equal to "Paid" OR "Cancelled"
+
+**Field Changes:**
+**Paid Disbursements** (Total_Disbursed__c), prev. label **Total Disbursed**
+Description Updated: Total of all disbursements with a status of "Paid"
+
+**Available for Disbursement** (Total_Remaining__c), prev. label **Total Remaining**
+Description Updated: Amount remaining to be disbursed
+
+**Formula Updated: Awarded_Amount__c - Total_Disbursed__c - Unpaid_Disbursements__c
