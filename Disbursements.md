@@ -32,9 +32,11 @@ Rollup of: Summarizes Disbursements not equal to "Paid" OR "Cancelled"
 
 **Field Changes:**
 **Paid Disbursements** (Total_Disbursed__c), prev. label **Total Disbursed**
+
 Description Updated: Total of all disbursements with a status of "Paid"
 
 **Available for Disbursement** (Total_Remaining__c), prev. label **Total Remaining**
+
 Description Updated: Amount remaining to be disbursed
 
 **Formula Updated: Awarded_Amount__c - Total_Disbursed__c - Unpaid_Disbursements__c
