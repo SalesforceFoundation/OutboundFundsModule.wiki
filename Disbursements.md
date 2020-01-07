@@ -24,7 +24,7 @@ To create Disbursements:
 8. The system will calculate Disbursements based on the selected intervals and Amount. You can edit these inline if you want to make additional changes, and click Save when you're ready to commit these Disbursements to your Funding Request record.
 ![ScheduleDisbursements](https://github.com/SFDO-Community/OutboundFunds/blob/master/images/Schedule%20Disbursements.png)
 
-**New Field(s)**
+_**New Field(s)**_
 
 **Unpaid Disbursements** (Unpaid_Disbursements__c)
 
@@ -34,7 +34,7 @@ Description:
 
 Rollup of: Summarizes Disbursements not equal to "Paid" OR "Cancelled"
 
-**Field Changes:**
+_**Field Changes:**_
 
 **Paid Disbursements** (Total_Disbursed__c), prev. label **Total Disbursed**
 
