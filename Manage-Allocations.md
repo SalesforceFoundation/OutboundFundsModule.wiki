@@ -28,4 +28,4 @@ In order for the GAU Expenditure records to be visible via the GAU Expenditure R
 The Manage Allocations wizard has been configured so that a new GAU Expenditure cannot be assigned to an inactive GAU. In addition, an existing GAU Expenditure cannot be updated if it was assigned to an inactive GAU. Should you need to create or edit a GAU Expenditure assigned to an inactive GAU, the two options you have are:
 
 1. Use the GAU Expenditure related list from the disbursements tab: Select the GAU Expenditure record, and create/edit the record via the standard Salesforce interface.
-2. To use the Manage Allocations wizards: Navigate to the GAU record and temporarily active the record.  Once the changes are done, you should mark the GAU as inactive again.
+2. To use the Manage Allocations wizard: Navigate to the GAU record and temporarily active the record.  Once the changes are done, you should mark the GAU as inactive again.
