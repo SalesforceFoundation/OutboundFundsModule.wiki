@@ -22,11 +22,11 @@ The Manage Expenditures wizard is a Lightning Component and has been added to th
 
 ![DemoGAUExpenditures](https://github.com/SFDO-Community/OutboundFunds/blob/master/images/DemoGAUExpenditures.png)
 
+# Additional Details
 If a disbursement is in a status of **paid or cancelled**, the manage expenditures wizard will not be able to be used.
 
 In order for the GAU Expenditure records to be visible via the GAU Expenditure Related List, you will need to refresh the disbursement record page.
 
-#Refresh List
 If another user has saved their updates to the GAU expenditures for that disbursement, clicking **Refresh List** to pull their update onto your page.
 
 # Inactive GAUs
