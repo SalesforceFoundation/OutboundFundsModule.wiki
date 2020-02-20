@@ -27,7 +27,7 @@ If a disbursement is in a status of **paid or cancelled**, the manage expenditur
 
 In order for the GAU Expenditure records to be visible via the GAU Expenditure Related List, you will need to refresh the disbursement record page.
 
-If another user has saved their updates to the GAU expenditures for that disbursement, clicking **Refresh List** to pull their update onto your page.
+If another user has saved their updates to the GAU expenditures for that disbursement, clicking **Refresh List** in the wizard will pull their update onto your page.
 
 # Inactive GAUs
 The Manage Expenditures wizard has been configured so that a new GAU Expenditure cannot be assigned to an inactive GAU. In addition, an existing GAU Expenditure cannot be updated if it was assigned to an inactive GAU. Should you need to create or edit a GAU Expenditure assigned to an inactive GAU, the two options you have are:
