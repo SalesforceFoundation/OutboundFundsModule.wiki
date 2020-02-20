@@ -1,5 +1,5 @@
 # Initial Setup
-The Manage Expenditures wizard is a Lightning Component and has been added to the **Disbursement NPSP Record Page**. If you want to change the location of the Lightning Page or add to different Lightning Page, follow the steps below:
+The Manage Expenditures wizard is a Lightning Component and has been added to the **Disbursement NPSP Record Page**. If you want to change the location of the Lightning Component or add to different Lightning Page, follow the steps below:
 
 1. Via setup, navigate to the Disbursement Object
 2. Select the Lightning Record Pages section
