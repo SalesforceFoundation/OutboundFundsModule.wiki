@@ -35,3 +35,6 @@ Suggestions include:
 * Send Reminders on upcoming Requirements for Reports.
 * When a Request is Approved, send a message or assign a task to accounting staff to process disbursements.
 * Send Award Letters, Email Confirmations to requestors to keep them notified of the Request status.
+
+## Watch a video tutorial on Requirements
+[NPSP Videography Video - Outbound Funds How-To Series: Create Requirements for a Funding Request](https://www.youtube.com/watch?v=2qtZd1dagmI)
