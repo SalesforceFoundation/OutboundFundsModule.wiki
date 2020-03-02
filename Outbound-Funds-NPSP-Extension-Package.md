@@ -3,7 +3,7 @@ The Outbound Funds NPSP Extension is a package to connect the Outbound Funds (Co
 
 # What do you get with Outbound Funds NPSP Extension?
 Outbound Funds (Core) has four custom objects that connect only to Standard Salesforce objects. The Outbound Funds Extension Package adds to this functionality with an additional custom object. This package can be used by an organization with NPSP wishing to customize their Salesforce to manage Outbound Funds. 
-![Image]([CustomObjects](https://github.com/SFDO-Community/OutboundFunds/blob/master/images/Custom%20Objects.png))
+![CustomObject](https://github.com/SFDO-Community/OutboundFunds/blob/master/images/Custom%20Objects.png)
 ## New Custom Objects
 * **GAU Expenditures** - Record that connects Disbursements to General Accounting Units to show from which General Accounting unit the funds should be disbursed.
 ## Modifications to Existing Objects
