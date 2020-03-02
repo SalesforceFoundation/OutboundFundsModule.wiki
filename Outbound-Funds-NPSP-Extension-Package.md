@@ -33,9 +33,9 @@ Outbound Funds (Core) has four custom objects that connect only to Standard Sale
 **Disbursement**
 1. Go to Setup.
 1. Click on the Object Manager Tab and Select **Disbursement**.
-![Image](https://github.com/SFDO-Community/OutboundFunds/blob/emilymorse-patch-1/images/Disbursement.png)
+![Image](https://github.com/SFDO-Community/OutboundFunds/blob/master/images/Disbursement.png)
 1. Click on Page Layouts in the sidebar and Click on **Page Layout Assignment**.
-![Image](https://github.com/SFDO-Community/OutboundFunds/blob/emilymorse-patch-1/images/Disbursement%20Layout.png)
+![Image](https://github.com/SFDO-Community/OutboundFunds/blob/master/images/Disbursement%20Layout.png)
 1. Edit the assignment to Assign the Disbursement NPSP Layout to all relevant profiles.
 1. In the sidebar, click on **Lightning Record Pages**.
 1. Click on the Disbursement NPSP Record Page.
@@ -50,9 +50,9 @@ Outbound Funds (Core) has four custom objects that connect only to Standard Sale
 **General Accounting Units**
 1. Go to Setup.
 1. Click on the Object Manager Tab and Select **General Accounting Unit**.
-![Image](https://github.com/SFDO-Community/OutboundFunds/blob/emilymorse-patch-1/images/GAU.png)
+![Image](https://github.com/SFDO-Community/OutboundFunds/blob/master/images/GAU.png)
 1. Click on Page Layouts in the sidebar and Click on **Page Layout Assignment**.
-![Image](https://github.com/SFDO-Community/OutboundFunds/blob/emilymorse-patch-1/images/GAU%20Layout.png)
+![Image](https://github.com/SFDO-Community/OutboundFunds/blob/master/images/GAU%20Layout.png)
 1. Edit the assignment to Assign the GAU Outbound Funds Layout to all relevant profiles.
 1. In the sidebar, click on **Lightning Record Pages**.
 1. Click on the GAU Outbound Funds Record Page
@@ -67,7 +67,7 @@ Outbound Funds (Core) has four custom objects that connect only to Standard Sale
 **GAU Expenditures**
 1. Go to Setup.
 1. Click on the Object Manager Tab and Select **GAU Expenditure**.
-![Image](https://github.com/SFDO-Community/OutboundFunds/blob/emilymorse-patch-1/images/GAU%20Expenditure.png)
+![Image](https://github.com/SFDO-Community/OutboundFunds/blob/master/images/GAU%20Expenditure.png)
 1. In the sidebar, click on **Lightning Record Pages**.
 1. Click on the GAU Expenditure Record Page.
 1. Click on View.
