@@ -1,4 +1,4 @@
-The Outbound Funds EDA Extension package is currently on hold as the roadmap for EDA is defined and advanced. Stay tuned for that excited addition to the Outbound Fund package group. Until then, there are few configuration adjustments that you can use to make the Outbound Funds (core) package fit more closely within the EDA architecture. 
+The Outbound Funds EDA Extension package is currently on hold as the roadmap for EDA is defined and advanced. Stay tuned for that exciting addition to the Outbound Fund package group. Until then, there are few configuration adjustments that you can use to make the Outbound Funds (core) package fit more closely within the EDA architecture. 
 
 Once you have installed the Outbound Fund (core) package:  
 1. Connect Funding Programs into EDA Account model
