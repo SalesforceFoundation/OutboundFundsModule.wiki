@@ -14,8 +14,8 @@
   * [Power of Us Hub Collaboration Group](https://powerofus.force.com/profilephoto/7291E000000MTAj/M) 
 
  #### Architecture
-  * Outbound Funds Entity Relationship Diagram - Coming Soon!
-  * Outbound Funds Data Dictionary - Coming Soon!
+[//]:  * Outbound Funds Entity Relationship Diagram - Coming Soon!
+[//]:  * Outbound Funds Data Dictionary - Coming Soon!
   * [Funding Request Object](./Funding-Request-Object)
   * [Requirements Object](./Requirements-Object)
   * [Disbursements](./Disbursements)
@@ -30,8 +30,8 @@
   * [Path for Funding Requests](./Path-for-Funding-Requests)
   * [Validation Rules](./Validation-Rules)
 
- #### Reporting
-  * Outbound Funds Report Workbook - Coming Soon!
+[//]: #### Reporting
+[//]:  * Outbound Funds Report Workbook - Coming Soon!
 
  #### Additional Functionality
   * [Applications](./Applications)
