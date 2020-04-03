@@ -14,7 +14,7 @@
   * [Power of Us Hub Collaboration Group](https://powerofus.force.com/profilephoto/7291E000000MTAj/M) 
 
  #### Architecture
-[//]: # * Outbound Funds Entity Relationship Diagram - Coming Soon!
+[//]: # \* Outbound Funds Entity Relationship Diagram - Coming Soon!
   * [Outbound Funds Data Dictionary](https://salesforce.quip.com/z0hzAXpD8Da9)
   * [Funding Request Object](./Funding-Request-Object)
   * [Requirements Object](./Requirements-Object)
