@@ -38,7 +38,7 @@ Outbound Funds (Core) has five custom objects that connect only to Standard Sale
 1. Review all package objects. 
 1. Ask the following questions:
    1. Does this object track all of the information that our organization needs to be successful?
-   1. Are the picklist values relevant for our organization?
+   1. Are the [picklist values](https://salesforce.quip.com/z0hzAXpD8Da9#eDQACAs9qHo) relevant for our organization?
       1. Funding Programs
          1. Status
       1. Funding Requests
