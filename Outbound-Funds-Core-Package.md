@@ -70,5 +70,5 @@ _NOTE: For help on learning how to change picklists and page layouts - review th
 * Enter Requirements of documents, reviews, or actions needed to take the request through its full lifecycle.
 * Create outgoing payment records using Disbursements.
 
-### Watch a video tutorial on Funding Programs and Funding Requests:
+### Watch a Video Tutorial on Funding Programs and Funding Requests
 [NPSP Videography - Outbound Funds How-To Series: Create a Funding Program and Funding Request](https://www.youtube.com/watch?v=jjneSj1Nckg)
