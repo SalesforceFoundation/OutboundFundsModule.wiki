@@ -11,7 +11,7 @@ Outbound Funds (Core) has five custom objects that connect only to Standard Sale
 ### New Custom Objects
 * **Funding Program** - Thematic or strategic programs at an organization that have money to give to those requesting funds from the organization. 
 * [**Funding Request**](./Funding-Request-Object) - Applications for funding. These can be for outside organizations or internal requests for funding. It can be linked to an Account, Contact, or User as the applicant. 
-* [**Funding Request Role**] - Tracks related Contacts on Funding Requests.
+* [**Funding Request Role**](./Funding-Request-Roles) - Tracks related Contacts on Funding Requests.
 * [**Requirements**](./Requirements-Object) - Deliverables from the applicant or grantee or to the awardee from the organization.
 * [**Disbursement**](./Disbursements) - Payments you have made or plan to make to your awardee.
 
