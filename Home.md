@@ -26,7 +26,7 @@ These sections are a collection of additional, optional configuration suggestion
 * [Connecting to EDA](https://github.com/SFDO-Community/OutboundFunds/wiki/Connecting-to-EDA)  
 
 ## Report an issue or request a new feature
-Please log those as new issues here on GitHub (select the [Issues](./issues) tab and click "New Issue"). Use the following tags to properly classify your issue:
+Please log those as new issues here on GitHub (select the [Issues](../issues) tab and click "New Issue"). Use the following tags to properly classify your issue:
 * Issue or bug = "bug"
 * Feature request = "enhancement"
 
