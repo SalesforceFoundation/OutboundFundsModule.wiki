@@ -1,4 +1,4 @@
-![Outbound Funds](../../raw/master/images/Outbound%20Funds%20OSC%20Logo%20250x250.png "Outbound Funds")
+![Outbound Funds](../raw/master/images/Outbound%20Funds%20OSC%20Logo%20250x250.png "Outbound Funds")
 
 ### [Product Documentation Home](./Home)
  #### General Information
