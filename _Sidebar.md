@@ -1,3 +1,5 @@
+![Outbound Funds](../../raw/master/images/Outbound%20Funds%20OSC%20Logo%20250x250.png "Outbound Funds")
+
 ### [Product Documentation Home](./Home)
  #### General Information
   * [Outbound Funds Core Package](./Outbound-Funds-Core-Package)
@@ -8,8 +10,8 @@
  #### Install, Upgrade, and Release Information
   * Install
   * Upgrade
-  * Salesforce.org [Open Source Commons]()
-  * Power of Us Hub [Collaboration Group](https://powerofus.force.com/) 
+  * [Salesforce.org Open Source Commons]()
+  * [Power of Us Hub Collaboration Group](https://powerofus.force.com/profilephoto/7291E000000MTAj/M) 
 
  #### Architecture
   * Outbound Funds Entity Relationship Diagram - Coming Soon!
