@@ -25,7 +25,7 @@ These sections are a collection of additional, optional configuration suggestion
 * [Portal](./Portal)
 * [Connecting to EDA](./Connecting-to-EDA)  
 
-## Report an issue or request a new feature
+## Report an Issue or Request a New Feature
 Please log those as new issues here on GitHub (select the [Issues](../issues) tab and click "New Issue"). Use the following tags to properly classify your issue:
 * Issue or bug = "bug"
 * Feature request = "enhancement"
