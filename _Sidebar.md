@@ -9,7 +9,7 @@
 
  #### Install, Upgrade, and Release Information
   * [Install](https://install.salesforce.org/products/outbound-funds)
-  * Upgrade
+  * [Upgrade](./Funding-Request-Object)
   * [Salesforce.org Open Source Commons]()
   * [Power of Us Hub Collaboration Group](https://powerofus.force.com/profilephoto/7291E000000MTAj/M) 
 
