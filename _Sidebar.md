@@ -1,17 +1,17 @@
-  ## [Product Documentation Home](./Home)
-  ### General Information
+### [Product Documentation Home](./Home)
+ #### General Information
   * [Outbound Funds Core Package](./Outbound-Funds-Core-Package)
   * [Use Cases](./Use-Cases)
   * [Outbound Funds NPSP Extension Package](./Outbound-Funds-NPSP-Extension-Package)
   * [Connecting to EDA](./Connecting-to-EDA)
 
-  ### Install, Upgrade, and Release Information
+ #### Install, Upgrade, and Release Information
   * Install
   * Upgrade
   * Salesforce.org [Open Source Commons]()
   * Power of Us Hub [Collaboration Group](https://powerofus.force.com/) 
 
-  ### Architecture
+ #### Architecture
   * Outbound Funds Entity Relationship Diagram - Coming Soon!
   * Outbound Funds Data Dictionary - Coming Soon!
   * [Requirements Object](./Requirements-Object)
@@ -19,7 +19,7 @@
   * [Funding Request Object](./Funding-Request-Object)
   * [Funding Request Roles](./Funding-Request-Roles)
 
-   ### Configure Outbound Funds
+ #### Configure Outbound Funds
   * [Approval Processes](./Approval-Processes)
   * [Quick Actions for Funding Requests](./Quick-Actions-for-Funding-Requests)
   * [Kanban for Funding Requests](./Kanban-for-Funding-Requests)
@@ -28,10 +28,10 @@
   * [Path for Funding Requests](./Path-for-Funding-Requests)
   * [Validation Rules](./Validation-Rules)
 
-  ### Reporting
+ #### Reporting
   * Outbound Funds Report Workbook - Coming Soon!
 
-  ### Additional Functionality
+ #### Additional Functionality
   * [Applications](./Applications)
   * [Portal](./Portal)
 
