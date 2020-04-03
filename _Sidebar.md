@@ -8,7 +8,7 @@
   * [Connecting to EDA](./Connecting-to-EDA)
 
  #### Install, Upgrade, and Release Information
-  * Install
+  * [Install](https://install.salesforce.org/products/outbound-funds)
   * Upgrade
   * [Salesforce.org Open Source Commons]()
   * [Power of Us Hub Collaboration Group](https://powerofus.force.com/profilephoto/7291E000000MTAj/M) 
@@ -16,9 +16,9 @@
  #### Architecture
   * Outbound Funds Entity Relationship Diagram - Coming Soon!
   * Outbound Funds Data Dictionary - Coming Soon!
+  * [Funding Request Object](./Funding-Request-Object)
   * [Requirements Object](./Requirements-Object)
   * [Disbursements](./Disbursements)
-  * [Funding Request Object](./Funding-Request-Object)
   * [Funding Request Roles](./Funding-Request-Roles)
 
  #### Configure Outbound Funds
