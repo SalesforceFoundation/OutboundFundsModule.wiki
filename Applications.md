@@ -7,7 +7,7 @@ An Application object and external facing Application form is not a part of the 
 * [Fluid Review by SurveyMonkey](https://fluidreview.com/grant-management-software/)
 * [EASY](https://github.com/SalesforceFoundation/EASY-Open-Source-Solution) Application Solution (open source from Salesforce.org; connects with a community)
 * Salesforce Community (see [Portal](https://github.com/SFDO-Community/OutboundFunds/wiki/Portal) documentation) 
-* Visualforce Pages
+* [Visualforce Pages](https://trailhead.salesforce.com/en/content/learn/modules/lex_dev_visualforce)
 
 **Considerations for Selecting a Tool**
 1. Budget - each tool has a different pricing structure. Balance your needs with your budget.
@@ -20,12 +20,12 @@ An Application object and external facing Application form is not a part of the 
 1. If you already have an existing form/application tool, 
     1. Create a Lookup on the existing Application object to Funding Request.
     1. Add the Application Related List to Funding Request Page Layout(s).
-    1. Create a Process Builder that will create a Funding Request record when an application is submitted.
+    1. Use Process Builder to create a process that will create a Funding Request record when an application is submitted.
 1. If you do not have an existing/application tool,
     1. Create an Application object to store responses to application questions.
     1. Create a Loookup on the Application object to Funding Request.
     1. Add the Application Related List to Funding Request Page Layout(s).
-    1. Create a Process Builder that will create a Funding Request record when an application is submitted. 
+    1. Use Process Builder to create a process that will create a Funding Request record when an application is submitted. 
 
 FormAssembly: [Recommended Configuration](https://drive.google.com/file/d/1-OlrRCLGeJC7jeqPRoJEGvDbuc8DC94n/view)
 
