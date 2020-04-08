@@ -16,11 +16,11 @@
  #### Architecture
   * Outbound Funds Entity Relationship Diagram - Coming Soon!
   * [Outbound Funds Data Dictionary](https://salesforce.quip.com/z0hzAXpD8Da9)
-  * [Funding Request Object](./Funding-Request-Object)
-  * [Requirements Object](./Requirements-Object)
   * [Disbursements](./Disbursements)
-  * [Funding Request Roles](./Funding-Request-Roles)
   * [Funding Program]()
+  * [Funding Request Object](./Funding-Request-Object)
+  * [Funding Request Roles](./Funding-Request-Roles)
+  * [Requirements Object](./Requirements-Object)
 
  #### Configure Outbound Funds
   * [Approval Processes](./Approval-Processes)
