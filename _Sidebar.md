@@ -24,11 +24,11 @@
 
  #### Configure Outbound Funds
   * [Approval Processes](./Approval-Processes)
+  * [Other Suggested Automation](./Other-Suggested-Automation)
   * [Quick Actions for Funding Requests](./Quick-Actions-for-Funding-Requests)
   * [Kanban for Funding Requests](./Kanban-for-Funding-Requests)
-  * [Manage Expenditures](./Manage-Expenditures)
-  * [Other Suggested Automation](./Other-Suggested-Automation)
   * [Path for Funding Requests](./Path-for-Funding-Requests)
+  * [Manage Expenditures](./Manage-Expenditures)
   * [Validation Rules](./Validation-Rules)
 
  #### Reporting
