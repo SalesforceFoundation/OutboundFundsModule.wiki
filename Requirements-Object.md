@@ -1,8 +1,8 @@
-**What Are Requirements?**
+## What Are Requirements?
 
-Requirements are any item that is necessary to complete or manage a funding request. These are designed to be used for managing requirements of the requestor, but also flexible enough to be used for internal processes.
+[Requirements](https://salesforce.quip.com/z0hzAXpD8Da9#eDQACAbL9eh) (outfunds__Requirement__c) are any item that is necessary to complete or manage a funding request. These are designed to be used for managing requirements of the requestor, but also flexible enough to be used for internal processes.
 
-**Requirements Use Cases**
+## Requirements Use Cases
 1) Monitoring Documentation Submission
 For applicants, supporting documentation is often required to approve a request. This can be used to ensure and manage collected or outstanding documentation and to ensure an organization is eligible before being awarded and funds disbursed. Depending on the needs of the organization, it is possible that one or more requirements must be submitted prior to disbursing funds.
 
@@ -27,7 +27,7 @@ Items an organization might want to use requirements internally for:
 * Request Review, assigning the request to a staff member to validate supporting documentation, mission/program alignment
 * Award and disbursement monitoring, staff could be assigned to verify program fund availability or other accounting related checks & balances before funding is awarded.
 
-**Requirements & Automation**
+## Requirements & Automation
 
 An organization could also use automation tools like Process Builder or Workflow Rules to further extend the assignments made to staff or contacts on a requirement.
 
