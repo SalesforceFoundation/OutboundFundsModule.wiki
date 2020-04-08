@@ -8,9 +8,9 @@
   * [Connecting to EDA](./Connecting-to-EDA)
 
  #### Install, Upgrade, and Release Information
-  * [Install](https://install.salesforce.org/products/outbound-funds)
-  * [Upgrade](./Funding-Request-Object)
-  * [Salesforce.org Open Source Commons]()
+  * [Install Outbound Funds](https://install.salesforce.org/products/outbound-funds)
+  * [Upgrade to the Latest Version](./Funding-Request-Object)
+  * [Salesforce.org Open Source Commons](https://powerofus.force.com/s/group/0F980000000PShyCAG/open-source-commons-community-sprints)
   * [Power of Us Hub Collaboration Group](https://powerofus.force.com/profilephoto/7291E000000MTAj/M) 
 
  #### Architecture
@@ -20,6 +20,7 @@
   * [Requirements Object](./Requirements-Object)
   * [Disbursements](./Disbursements)
   * [Funding Request Roles](./Funding-Request-Roles)
+  * [Funding Program]()
 
  #### Configure Outbound Funds
   * [Approval Processes](./Approval-Processes)
