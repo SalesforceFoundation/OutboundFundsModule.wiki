@@ -10,7 +10,7 @@
  #### Install, Upgrade, and Release Information
   * [Install Outbound Funds](https://install.salesforce.org/products/outbound-funds)
   * [Upgrade to the Latest Version](./Funding-Request-Object)
-  * [Salesforce.org Open Source Commons](https://powerofus.force.com/s/group/0F980000000PShyCAG/open-source-commons-community-sprints)
+  * [Salesforce.org Open Source Commons](https://powerofus.force.com/s/article/SFDO-OSC-Get-Started)
   * [Power of Us Hub Collaboration Group](https://powerofus.force.com/profilephoto/7291E000000MTAj/M) 
 
  #### Architecture
