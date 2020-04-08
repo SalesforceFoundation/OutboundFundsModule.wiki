@@ -1,1 +1,1 @@
-outfunds__Funding_Program__c
+The [Funding Program object](https://salesforce.quip.com/z0hzAXpD8Da9#eDQACA7hfSo) (outfunds__Funding_Program__c) represents a program to which the Funding Request is related.  Funding Programs can exist in a hierarchy, so you could have a parent funding program for Food Security that had child funding programs for Food Bank and Nutritional Counseling (as an example).
