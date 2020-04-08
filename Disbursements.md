@@ -1,3 +1,6 @@
+The [Disbursement object](https://salesforce.quip.com/z0hzAXpD8Da9#eDQACA5h4q2) (outfunds__Disbursement__c) represents a disbursement related to the funding request.  Think of Disbursements as the record of when and how funds are paid.
+
+## Disbursements Wizard
 The Disbursements wizard assists users in creating the appropriate number and amounts of disbursements for a particular Funding Request. Each Disbursement includes a disbursement date and an amount. The tool will not allow you to save a greater value of disbursements for a particular Funding Request than the total Awarded Amount of the Funding Request. **This change was made generally available with package version 1.16 as of 1/06/2020.**
 
 ## Configuration Steps
