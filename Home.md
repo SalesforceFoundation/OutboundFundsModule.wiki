@@ -25,15 +25,12 @@ These sections are a collection of additional, optional configuration suggestion
 * [Portal](./Portal)
 * [Connecting to EDA](./Connecting-to-EDA)  
 
-## Report an Issue or Request a New Feature
-Please log those as new issues here on GitHub (select the [Issues](../issues) tab and click "New Issue"). Use the following labels to properly classify your issue:
-* Issue or bug = "bug"
-* Feature request = "enhancement"
+## Requesting New Features and Tracking Issues 
+New feature requests and issues are managed through the Salesforce Trailblazer Community. Add your feature requests to the [Idea Exchange](https://ideas.salesforce.com/s/search#t=All&sort=relevancy&f:@sfcategoryfull=[Nonprofit%7COutbound%20Funds%20Module]). Track issues through [Known Issues](https://trailblazer.salesforce.com/issues_index?tag=SFDO%20Outbound%20Funds%20Module).
 
 ## Additional Links
 * Connect With Other Users
-You can connect with fellow users of Outbound Funds in the Salesforce.org Power of Us Hub
-   * [Community Project - Outbound Funds](https://powerofus.force.com/s/group/0F980000000CvlMCAS/community-project-outbound-funds)
+Connect with fellow users in the [Outbound Funds Module (SFDO Product)](https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000kHi0SAE)
 * Give us feedback!
    * [Grants Management Survey](https://goo.gl/w6dKhy)
    * [Community Impact Survey](https://forms.gle/byh6kx8gy2f4fEXq7)
