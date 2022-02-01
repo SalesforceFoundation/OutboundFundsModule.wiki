@@ -26,7 +26,7 @@ These sections are a collection of additional, optional configuration suggestion
 * [Connecting to EDA](./Connecting-to-EDA)  
 
 ## Requesting New Features and Tracking Issues 
-New feature requests and issues are managed through the Salesforce Trailblazer Community. Add your feature requests to the [Idea Exchange](https://ideas.salesforce.com/s/search#t=All&sort=relevancy&f:@sfcategoryfull=[Nonprofit%7COutbound%20Funds%20Module]). Track issues through [Known Issues](https://trailblazer.salesforce.com/issues_index?tag=SFDO%20Outbound%20Funds%20Module).
+New feature requests and issues are managed through the Salesforce Trailblazer Community. Add your feature requests to the [IdeaExchange](https://ideas.salesforce.com/s/search#t=All&sort=relevancy&f:@sfcategoryfull=[Nonprofit%7COutbound%20Funds%20Module]). Track issues through [Known Issues](https://trailblazer.salesforce.com/issues_index?tag=SFDO%20Outbound%20Funds%20Module).
 
 ## Additional Links
 * Connect With Other Users
