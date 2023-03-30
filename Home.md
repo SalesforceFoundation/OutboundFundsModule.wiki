@@ -1,4 +1,4 @@
-test Hello! Use the included documentation to learn how to setup, use and customize Outbound Funds.
+Hello! Use the included documentation to learn how to setup, use and customize Outbound Funds.
 
 ## Outbound Funds Overview
 The Outbound Funds (Core) managed package (and the NPSP Extension) has been designed to be a solid, expandable foundation for managing outbound grants, scholarships, internal programmatic funding requests…the possible use cases are truly endless!
